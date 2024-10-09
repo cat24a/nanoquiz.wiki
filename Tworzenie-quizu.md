@@ -1,5 +1,7 @@
 Chcesz stworzyć własny quiz? Tu zobaczysz, jak to zrobić.
 
+Ten poradnik pokazuje, jak stworzyć swój własny quiz. Jeśli chcesz dodać istniejący quiz, [kliknij tutaj](https://github.com/cat24a/nanoquiz/wiki/Dodawanie-quizu).
+
 # Tworzenie pliku
 1. Stwórz nowy plik tekstowy w folderze `quiz` w folderze programu.
 2. Edytuj plik tekstowy w edytorze tekstu. (np. notatnik Windows) **UWAGA:** Word/Wordpad **NIE** jest odpowiednim edytorem tekstu.
