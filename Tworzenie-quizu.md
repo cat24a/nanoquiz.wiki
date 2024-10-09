@@ -20,3 +20,7 @@ Format pliku jest bardzo prosty.
 - NanoQuiz jest narzędziem do nauki, nie — sprawdzianem.
 - Jeśli zdradzisz odpowiedź na jakieś pytanie w innym, nie jest to problem. Najważniejsze, żeby twoje pytanie było czytelne.
 - Nie należy zostawiać pustych linijek w pliku.
+
+# Co dalej?
+- Uruchom NanoQuiz, aby być przepytywanym.
+- Udostępnij swój quiz kolegom, aby oni też mogli się uczyć!
