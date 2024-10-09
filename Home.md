@@ -1,1 +1,1 @@
-Welcome to the nanoquiz wiki!
+Witaj w NanoQuiz. Ten poradnik pokaże Ci, jak zacząć.
