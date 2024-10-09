@@ -1,4 +1,4 @@
-# NanoQuiz
+# NanoQuiz Java Edition
 
 Witaj w NanoQuiz Java Edition — aplikacji, która przepytuje cię automatycznie.
 
