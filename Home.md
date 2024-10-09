@@ -1,6 +1,6 @@
 # NanoQuiz
 
-Witaj w NanoQuiz Java Edition!
+Witaj w NanoQuiz Java Edition — aplikacji, która przepytuje cię automatycznie.
 
 ## Funkcje
 - Pomaga uczyć się historii, matematyki oraz niemieckiego.
