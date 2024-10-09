@@ -14,7 +14,7 @@ Format pliku jest bardzo prosty.
 
 # O czym należy pamiętać
 - Pytania nie uwzględniają wielkich/małych liter.
-- NanoQuiz wymaga wpisania pełnej odpowiedzi i sprawdza ja automatycznie. Dlatego nie należy zadawać pytań opisowych.
+- NanoQuiz wymaga wpisania pełnej odpowiedzi i sprawdza ją automatycznie. Dlatego nie należy zadawać pytań opisowych.
 - NanoQuiz jest narzędziem do nauki, nie — sprawdzianem.
 - Jeśli zdradzisz odpowiedź na jakieś pytanie w innym, nie jest to problem. Najważniejsze, żeby twoje pytanie było czytelne.
 - Nie należy zostawiać pustych linijek w pliku.
