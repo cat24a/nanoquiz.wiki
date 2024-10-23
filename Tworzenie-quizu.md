@@ -14,6 +14,18 @@ Format pliku jest bardzo prosty.
 - W 4. linijce wpisz odpowiedź na drugie pytanie.
 - itd.
 
+## Przykład
+```
+W którym roku była bitwa pod Grunwaldem?
+1410
+Jakie narzędzie służy do wiercenia dziur?
+wiertarka
+```
+
+# Zaawansowanie funkcje
+
+Jeśli chcesz mieć pełną kontrolę nad sposobem sprawdzania odpowiedzi użytkowników, możesz skorzystać z zaawansowanych funkcji, takich jak [sprawdzacze odpowiedzi](https://github.com/cat24a/nanoquiz/wiki/Sprawdzacze-odpowiedzi).
+
 # O czym należy pamiętać
 - Pytania nie uwzględniają wielkich/małych liter.
 - NanoQuiz wymaga wpisania pełnej odpowiedzi i sprawdza ją automatycznie. Dlatego nie należy zadawać pytań opisowych.
