@@ -22,10 +22,6 @@ Jakie narzędzie służy do wiercenia dziur?
 wiertarka
 ```
 
-# Zaawansowanie funkcje
-
-Jeśli chcesz mieć pełną kontrolę nad sposobem sprawdzania odpowiedzi użytkowników, możesz skorzystać z zaawansowanych funkcji, takich jak [sprawdzacze odpowiedzi](https://github.com/cat24a/nanoquiz/wiki/Sprawdzacze-odpowiedzi).
-
 # O czym należy pamiętać
 - Pytania nie uwzględniają wielkich/małych liter.
 - NanoQuiz wymaga wpisania pełnej odpowiedzi i sprawdza ją automatycznie. Dlatego nie należy zadawać pytań opisowych.
@@ -36,3 +32,4 @@ Jeśli chcesz mieć pełną kontrolę nad sposobem sprawdzania odpowiedzi użytk
 # Co dalej?
 - Uruchom NanoQuiz, aby być przepytywanym.
 - Udostępnij swój quiz kolegom, aby oni też mogli się uczyć!
+- Naucz się bardziej zaawansowanych funkcji, jak np. [sprawdzacze odpowiedzi](https://github.com/cat24a/nanoquiz/wiki/Sprawdzacze-odpowiedzi).
