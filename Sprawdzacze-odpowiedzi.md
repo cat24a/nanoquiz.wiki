@@ -79,3 +79,33 @@ Kto stworzył NanoQuiz?
 Wpisz dwie spacje:
 (literal)  
 ```
+
+
+## Sprawdzacze złożone
+Są to sprawdzacze modyfikujące działanie innych sprawdzaczy.
+
+### `multi` (`multiple`)
+Pozwala na ustalenie wielu poprawnych odpowiedzi. Odpowiedzi te mogą zawierać dodatkowe sprawdzacze. Odpowiedzi należy oddzielić średnikiem (`;`). Jeśli przed odpowiedzią jest spacja, zostanie usunięta (ale tylko jedna).
+
+```
+Jak nazywa się siła oddziaływania między ziemią a przedmiotem?
+(multi) siła grawitacji; grawitacja
+```
+
+```
+Jaka instrukcja tworzy pętlę w języku programowania Python?
+(multi) (literal)while; (literal)for
+```
+
+### `renamed`
+Zmienia odpowiedź widoczną na ekranie błędu. Należy podać odpowiedź widoczną na ekranie błędu, średnik, sprawdzaną odpowiedź.
+
+```
+Wpisz spację:
+(renamed) <SPACJA>; (literal) 
+```
+
+```
+Jakie liczby wymyślił Leonard Euler?
+(renamed) zespolone lub urojone; (multi) zespolone; urojone
+```
