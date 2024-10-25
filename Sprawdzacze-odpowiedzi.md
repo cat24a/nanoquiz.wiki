@@ -109,3 +109,16 @@ Wpisz spację:
 Jakie liczby wymyślił Leonard Euler?
 (renamed) zespolone lub urojone; (multi) zespolone; urojone
 ```
+
+### `umlaut`
+Pozwala wpisywać `A:U:O:` zamiast `ÄÜÖ`. Szczególnie przydatne w przypadku zadań z niemieckiego. Jeśli nie zostanie podany żaden dodatkowy sprawdzacz odpowiedzi, zostanie użyty [`cs`](#cs-case_sensitive).
+
+```
+Przetłumacz na niemiecki: wiatrak
+(umlaut) Windmühle
+```
+
+```
+Przetłumacz na niemiecki: wiatrak
+(umlaut) Windmu:hle
+```
